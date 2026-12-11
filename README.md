@@ -66,3 +66,8 @@ The geolocation file is not loaded.
 ## Tools
 
 Power BI Desktop, Power Query, DAX.
+
+
+## Author
+
+Zurie Ismail | [LinkedIn](https://www.linkedin.com/in/zurie-i-8b1a36452) | [GitHub](https://github.com/zi-analytics)
